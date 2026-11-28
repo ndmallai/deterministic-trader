@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-19",
+  "as_of": "2026-11-25",
   "cross_check": [
     {
       "cik": "0001090872",
@@ -3014,2522 +3014,2522 @@
       "symbol": "ZTS"
     }
   ],
-  "generated_at": "2026-11-21T11:48:28-05:00",
+  "generated_at": "2026-11-28T12:34:35-05:00",
   "holdings": [
     {
       "sector": null,
       "symbol": "A",
-      "weight": 0.079717
+      "weight": 0.081038
     },
     {
       "sector": null,
       "symbol": "AAPL",
-      "weight": 8.224947
+      "weight": 8.365674
     },
     {
       "sector": null,
       "symbol": "ABBV",
-      "weight": 0.808416
+      "weight": 0.838677
     },
     {
       "sector": null,
       "symbol": "ABNB",
-      "weight": 0.11692
+      "weight": 0.116356
     },
     {
       "sector": null,
       "symbol": "ABT",
-      "weight": 0.290188
+      "weight": 0.30139
     },
     {
       "sector": null,
       "symbol": "ACGL",
-      "weight": 0.059111
+      "weight": 0.06021
     },
     {
       "sector": null,
       "symbol": "ACN",
-      "weight": 0.215819
+      "weight": 0.237193
     },
     {
       "sector": null,
       "symbol": "ADBE",
-      "weight": 0.142089
+      "weight": 0.149074
     },
     {
       "sector": null,
       "symbol": "ADI",
-      "weight": 0.296558
+      "weight": 0.26143
     },
     {
       "sector": null,
       "symbol": "ADM",
-      "weight": 0.05238
+      "weight": 0.051952
     },
     {
       "sector": null,
       "symbol": "ADP",
-      "weight": 0.193188
+      "weight": 0.202928
     },
     {
       "sector": null,
       "symbol": "ADSK",
-      "weight": 0.082708
+      "weight": 0.08375
     },
     {
       "sector": null,
       "symbol": "AEE",
-      "weight": 0.049963
+      "weight": 0.0514
     },
     {
       "sector": null,
       "symbol": "AEP",
-      "weight": 0.109591
+      "weight": 0.111768
     },
     {
       "sector": null,
       "symbol": "AES",
-      "weight": 0.017342
+      "weight": 0.017322
     },
     {
       "sector": null,
       "symbol": "AFL",
-      "weight": 0.089877
+      "weight": 0.091757
     },
     {
       "sector": null,
       "symbol": "AIG",
-      "weight": 0.067114
+      "weight": 0.069341
     },
     {
       "sector": null,
       "symbol": "AIZ",
-      "weight": 0.025369
+      "weight": 0.02611
     },
     {
       "sector": null,
       "symbol": "AJG",
-      "weight": 0.114878
+      "weight": 0.120854
     },
     {
       "sector": null,
       "symbol": "AKAM",
-      "weight": 0.021044
+      "weight": 0.020324
     },
     {
       "sector": null,
       "symbol": "ALB",
-      "weight": 0.015813
+      "weight": 0.015522
     },
     {
       "sector": null,
       "symbol": "ALGN",
-      "weight": 0.017026
+      "weight": 0.017616
     },
     {
       "sector": null,
       "symbol": "ALL",
-      "weight": 0.108686
+      "weight": 0.110446
     },
     {
       "sector": null,
       "symbol": "ALLE",
-      "weight": 0.025573
+      "weight": 0.026397
     },
     {
       "sector": null,
       "symbol": "AMAT",
-      "weight": 0.434163
+      "weight": 0.398177
     },
     {
       "sector": null,
       "symbol": "AMCR",
-      "weight": 0.03156
+      "weight": 0.033723
     },
     {
       "sector": null,
       "symbol": "AMD",
-      "weight": 1.288807
+      "weight": 1.068525
     },
     {
       "sector": null,
       "symbol": "AME",
-      "weight": 0.085783
+      "weight": 0.084324
     },
     {
       "sector": null,
       "symbol": "AMGN",
-      "weight": 0.380893
+      "weight": 0.409186
     },
     {
       "sector": null,
       "symbol": "AMP",
-      "weight": 0.070029
+      "weight": 0.071746
     },
     {
       "sector": null,
       "symbol": "AMT",
-      "weight": 0.136042
+      "weight": 0.138472
     },
     {
       "sector": null,
       "symbol": "AMZN",
-      "weight": 4.076886
+      "weight": 3.867608
     },
     {
       "sector": null,
       "symbol": "ANET",
-      "weight": 0.320426
+      "weight": 0.276852
     },
     {
       "sector": null,
       "symbol": "AON",
-      "weight": 0.113144
+      "weight": 0.118649
     },
     {
       "sector": null,
       "symbol": "AOS",
-      "weight": 0.011541
+      "weight": 0.012172
     },
     {
       "sector": null,
       "symbol": "APA",
-      "weight": 0.025019
+      "weight": 0.025474
     },
     {
       "sector": null,
       "symbol": "APD",
-      "weight": 0.109
+      "weight": 0.112622
     },
     {
       "sector": null,
       "symbol": "APH",
-      "weight": 0.300763
+      "weight": 0.290379
     },
     {
       "sector": null,
       "symbol": "APO",
-      "weight": 0.0887
+      "weight": 0.091794
     },
     {
       "sector": null,
       "symbol": "APP",
-      "weight": 0.165816
+      "weight": 0.165606
     },
     {
       "sector": null,
       "symbol": "APTV",
-      "weight": 0.012328
+      "weight": 0.012379
     },
     {
       "sector": null,
       "symbol": "ARE",
-      "weight": 0.010568
+      "weight": 0.01089
     },
     {
       "sector": null,
       "symbol": "ARES",
-      "weight": 0.04499
+      "weight": 0.048377
     },
     {
       "sector": null,
       "symbol": "ATO",
-      "weight": 0.046029
+      "weight": 0.047225
     },
     {
       "sector": null,
       "symbol": "AVGO",
-      "weight": 2.661812
+      "weight": 2.307639
     },
     {
       "sector": null,
       "symbol": "AVY",
-      "weight": 0.022674
+      "weight": 0.023698
     },
     {
       "sector": null,
       "symbol": "AWK",
-      "weight": 0.047577
+      "weight": 0.048986
     },
     {
       "sector": null,
       "symbol": "AXON",
-      "weight": 0.040265
+      "weight": 0.044946
     },
     {
       "sector": null,
       "symbol": "AXP",
-      "weight": 0.264577
+      "weight": 0.265366
     },
     {
       "sector": null,
       "symbol": "AZO",
-      "weight": 0.086291
+      "weight": 0.089489
     },
     {
       "sector": null,
       "symbol": "BA",
-      "weight": 0.204824
+      "weight": 0.209721
     },
     {
       "sector": null,
       "symbol": "BAC",
-      "weight": 0.509867
+      "weight": 0.508984
     },
     {
       "sector": null,
       "symbol": "BALL",
-      "weight": 0.027362
+      "weight": 0.028918
     },
     {
       "sector": null,
       "symbol": "BAX",
-      "weight": 0.021329
+      "weight": 0.022864
     },
     {
       "sector": null,
       "symbol": "BBY",
-      "weight": 0.031616
+      "weight": 0.032633
     },
     {
       "sector": null,
       "symbol": "BDX",
-      "weight": 0.093291
+      "weight": 0.096938
     },
     {
       "sector": null,
       "symbol": "BE",
-      "weight": 0.079938
+      "weight": 0.072619
     },
     {
       "sector": null,
       "symbol": "BEN",
-      "weight": 0.015619
+      "weight": 0.015759
     },
     {
       "sector": null,
       "symbol": "BF.B",
-      "weight": 0.008613
+      "weight": 0.00846
     },
     {
       "sector": null,
       "symbol": "BG",
-      "weight": 0.023336
+      "weight": 0.022395
     },
     {
       "sector": null,
       "symbol": "BIIB",
-      "weight": 0.059162
+      "weight": 0.062512
     },
     {
       "sector": null,
       "symbol": "BKNG",
-      "weight": 0.178539
+      "weight": 0.18098
     },
     {
       "sector": null,
       "symbol": "BKR",
-      "weight": 0.074975
+      "weight": 0.074393
     },
     {
       "sector": null,
       "symbol": "BLK",
-      "weight": 0.264097
+      "weight": 0.2652
     },
     {
       "sector": null,
       "symbol": "BMY",
-      "weight": 0.192503
+      "weight": 0.2029
     },
     {
       "sector": null,
       "symbol": "BNY",
-      "weight": 0.158458
+      "weight": 0.160829
     },
     {
       "sector": null,
       "symbol": "BR",
-      "weight": 0.033495
+      "weight": 0.034415
     },
     {
       "sector": null,
       "symbol": "BRK.B",
-      "weight": 1.719425
+      "weight": 1.739371
     },
     {
       "sector": null,
       "symbol": "BRO",
-      "weight": 0.033612
+      "weight": 0.036396
     },
     {
       "sector": null,
       "symbol": "BSX",
-      "weight": 0.100385
+      "weight": 0.105243
     },
     {
       "sector": null,
       "symbol": "BX",
-      "weight": 0.140569
+      "weight": 0.143997
     },
     {
       "sector": null,
       "symbol": "BXP",
-      "weight": 0.016051
+      "weight": 0.016483
     },
     {
       "sector": null,
       "symbol": "C",
-      "weight": 0.31193
+      "weight": 0.306314
     },
     {
       "sector": null,
       "symbol": "CAH",
-      "weight": 0.102007
+      "weight": 0.105847
     },
     {
       "sector": null,
       "symbol": "CARR",
-      "weight": 0.068567
+      "weight": 0.071654
     },
     {
       "sector": null,
       "symbol": "CASY",
-      "weight": 0.041078
+      "weight": 0.041786
     },
     {
       "sector": null,
       "symbol": "CAT",
-      "weight": 0.398523
+      "weight": 0.402771
     },
     {
       "sector": null,
       "symbol": "CB",
-      "weight": 0.209518
+      "weight": 0.21517
     },
     {
       "sector": null,
       "symbol": "CBOE",
-      "weight": 0.060109
+      "weight": 0.059052
     },
     {
       "sector": null,
       "symbol": "CBRE",
-      "weight": 0.058852
+      "weight": 0.063175
     },
     {
       "sector": null,
       "symbol": "CCI",
-      "weight": 0.056272
+      "weight": 0.057383
     },
     {
       "sector": null,
       "symbol": "CCL",
-      "weight": 0.056699
+      "weight": 0.057519
     },
     {
       "sector": null,
       "symbol": "CDNS",
-      "weight": 0.135554
+      "weight": 0.130965
     },
     {
       "sector": null,
       "symbol": "CDW",
-      "weight": 0.033596
+      "weight": 0.035033
     },
     {
       "sector": null,
       "symbol": "CEG",
-      "weight": 0.134083
+      "weight": 0.125029
     },
     {
       "sector": null,
       "symbol": "CF",
-      "weight": 0.028287
+      "weight": 0.028678
     },
     {
       "sector": null,
       "symbol": "CFG",
-      "weight": 0.040936
+      "weight": 0.041736
     },
     {
       "sector": null,
       "symbol": "CHD",
-      "weight": 0.041968
+      "weight": 0.043309
     },
     {
       "sector": null,
       "symbol": "CHRW",
-      "weight": 0.025795
+      "weight": 0.027056
     },
     {
       "sector": null,
       "symbol": "CHTR",
-      "weight": 0.024042
+      "weight": 0.026558
     },
     {
       "sector": null,
       "symbol": "CI",
-      "weight": 0.116489
+      "weight": 0.115672
     },
     {
       "sector": null,
       "symbol": "CIEN",
-      "weight": 0.059989
+      "weight": 0.055397
     },
     {
       "sector": null,
       "symbol": "CINF",
-      "weight": 0.046598
+      "weight": 0.047608
     },
     {
       "sector": null,
       "symbol": "CL",
-      "weight": 0.124691
+      "weight": 0.128127
     },
     {
       "sector": null,
       "symbol": "CLX",
-      "weight": 0.020648
+      "weight": 0.02181
     },
     {
       "sector": null,
       "symbol": "CMCSA",
-      "weight": 0.141828
+      "weight": 0.146631
     },
     {
       "sector": null,
       "symbol": "CME",
-      "weight": 0.177595
+      "weight": 0.180547
     },
     {
       "sector": null,
       "symbol": "CMG",
-      "weight": 0.073937
+      "weight": 0.076095
     },
     {
       "sector": null,
       "symbol": "CMI",
-      "weight": 0.092971
+      "weight": 0.093259
     },
     {
       "sector": null,
       "symbol": "CMS",
-      "weight": 0.0352
+      "weight": 0.036207
     },
     {
       "sector": null,
       "symbol": "CNC",
-      "weight": 0.052306
+      "weight": 0.051578
     },
     {
       "sector": null,
       "symbol": "CNP",
-      "weight": 0.041423
+      "weight": 0.042723
     },
     {
       "sector": null,
       "symbol": "COF",
-      "weight": 0.179799
+      "weight": 0.18035
     },
     {
       "sector": null,
       "symbol": "COHR",
-      "weight": 0.068074
+      "weight": 0.062064
     },
     {
       "sector": null,
       "symbol": "COIN",
-      "weight": 0.039207
+      "weight": 0.037311
     },
     {
       "sector": null,
       "symbol": "COO",
-      "weight": 0.019054
+      "weight": 0.019651
     },
     {
       "sector": null,
       "symbol": "COP",
-      "weight": 0.261827
+      "weight": 0.261592
     },
     {
       "sector": null,
       "symbol": "COR",
-      "weight": 0.105131
+      "weight": 0.108949
     },
     {
       "sector": null,
       "symbol": "COST",
-      "weight": 0.783139
+      "weight": 0.777237
     },
     {
       "sector": null,
       "symbol": "CPAY",
-      "weight": 0.045965
+      "weight": 0.048034
     },
     {
       "sector": null,
       "symbol": "CPRT",
-      "weight": 0.04176
+      "weight": 0.044832
     },
     {
       "sector": null,
       "symbol": "CPT",
-      "weight": 0.015666
+      "weight": 0.016131
     },
     {
       "sector": null,
       "symbol": "CRH",
-      "weight": 0.097036
+      "weight": 0.104166
     },
     {
       "sector": null,
       "symbol": "CRL",
-      "weight": 0.025066
+      "weight": 0.025362
     },
     {
       "sector": null,
       "symbol": "CRM",
-      "weight": 0.242442
+      "weight": 0.260533
     },
     {
       "sector": null,
       "symbol": "CRWD",
-      "weight": 0.399962
+      "weight": 0.34346
     },
     {
       "sector": null,
       "symbol": "CSCO",
-      "weight": 0.602555
+      "weight": 0.598705
     },
     {
       "sector": null,
       "symbol": "CSGP",
-      "weight": 0.018973
+      "weight": 0.022462
     },
     {
       "sector": null,
       "symbol": "CSX",
-      "weight": 0.149268
+      "weight": 0.152623
     },
     {
       "sector": null,
       "symbol": "CTAS",
-      "weight": 0.121641
+      "weight": 0.126352
     },
     {
       "sector": null,
       "symbol": "CTSH",
-      "weight": 0.040951
+      "weight": 0.045997
     },
     {
       "sector": null,
       "symbol": "CVNA",
-      "weight": 0.078864
+      "weight": 0.078593
     },
     {
       "sector": null,
       "symbol": "CVS",
-      "weight": 0.165278
+      "weight": 0.167197
     },
     {
       "sector": null,
       "symbol": "CVX",
-      "weight": 0.658674
+      "weight": 0.672115
     },
     {
       "sector": null,
       "symbol": "D",
-      "weight": 0.094402
+      "weight": 0.096195
     },
     {
       "sector": null,
       "symbol": "DAL",
-      "weight": 0.079707
+      "weight": 0.07941
     },
     {
       "sector": null,
       "symbol": "DASH",
-      "weight": 0.095456
+      "weight": 0.100972
     },
     {
       "sector": null,
       "symbol": "DD",
-      "weight": 0.032864
+      "weight": 0.033687
     },
     {
       "sector": null,
       "symbol": "DDOG",
-      "weight": 0.090013
+      "weight": 0.085475
     },
     {
       "sector": null,
       "symbol": "DE",
-      "weight": 0.253016
+      "weight": 0.259259
     },
     {
       "sector": null,
       "symbol": "DECK",
-      "weight": 0.017155
+      "weight": 0.018574
     },
     {
       "sector": null,
       "symbol": "DELL",
-      "weight": 0.152542
+      "weight": 0.144828
     },
     {
       "sector": null,
       "symbol": "DG",
-      "weight": 0.047658
+      "weight": 0.049655
     },
     {
       "sector": null,
       "symbol": "DGX",
-      "weight": 0.046431
+      "weight": 0.047551
     },
     {
       "sector": null,
       "symbol": "DHI",
-      "weight": 0.058405
+      "weight": 0.064162
     },
     {
       "sector": null,
       "symbol": "DHR",
-      "weight": 0.229875
+      "weight": 0.229403
     },
     {
       "sector": null,
       "symbol": "DIS",
-      "weight": 0.334921
+      "weight": 0.349437
     },
     {
       "sector": null,
       "symbol": "DLR",
-      "weight": 0.098765
+      "weight": 0.094351
     },
     {
       "sector": null,
       "symbol": "DLTR",
-      "weight": 0.043512
+      "weight": 0.047173
     },
     {
       "sector": null,
       "symbol": "DOC",
-      "weight": 0.021504
+      "weight": 0.02318
     },
     {
       "sector": null,
       "symbol": "DOV",
-      "weight": 0.04362
+      "weight": 0.044756
     },
     {
       "sector": null,
       "symbol": "DOW",
-      "weight": 0.035177
+      "weight": 0.034453
     },
     {
       "sector": null,
       "symbol": "DPZ",
-      "weight": 0.018813
+      "weight": 0.019284
     },
     {
       "sector": null,
       "symbol": "DRI",
-      "weight": 0.042424
+      "weight": 0.044167
     },
     {
       "sector": null,
       "symbol": "DTE",
-      "weight": 0.045854
+      "weight": 0.046349
     },
     {
       "sector": null,
       "symbol": "DUK",
-      "weight": 0.162263
+      "weight": 0.165903
     },
     {
       "sector": null,
       "symbol": "DVA",
-      "weight": 0.00854
+      "weight": 0.008884
     },
     {
       "sector": null,
       "symbol": "DVN",
-      "weight": 0.074501
+      "weight": 0.075128
     },
     {
       "sector": null,
       "symbol": "DXCM",
-      "weight": 0.048666
+      "weight": 0.051433
     },
     {
       "sector": null,
       "symbol": "EBAY",
-      "weight": 0.075795
+      "weight": 0.074624
     },
     {
       "sector": null,
       "symbol": "ECHO",
-      "weight": 0.020634
+      "weight": 0.019144
     },
     {
       "sector": null,
       "symbol": "ECL",
-      "weight": 0.120886
+      "weight": 0.125455
     },
     {
       "sector": null,
       "symbol": "ED",
-      "weight": 0.071075
+      "weight": 0.07176
     },
     {
       "sector": null,
       "symbol": "EFX",
-      "weight": 0.033481
+      "weight": 0.035182
     },
     {
       "sector": null,
       "symbol": "EG",
-      "weight": 0.024303
+      "weight": 0.024953
     },
     {
       "sector": null,
       "symbol": "EIX",
-      "weight": 0.039261
+      "weight": 0.039445
     },
     {
       "sector": null,
       "symbol": "EL",
-      "weight": 0.040618
+      "weight": 0.043699
     },
     {
       "sector": null,
       "symbol": "ELV",
-      "weight": 0.136406
+      "weight": 0.136092
     },
     {
       "sector": null,
       "symbol": "EME",
-      "weight": 0.045309
+      "weight": 0.044725
     },
     {
       "sector": null,
       "symbol": "EMR",
-      "weight": 0.141696
+      "weight": 0.141207
     },
     {
       "sector": null,
       "symbol": "EOG",
-      "weight": 0.126596
+      "weight": 0.125456
     },
     {
       "sector": null,
       "symbol": "EQIX",
-      "weight": 0.161912
+      "weight": 0.155407
     },
     {
       "sector": null,
       "symbol": "EQT",
-      "weight": 0.049924
+      "weight": 0.052122
     },
     {
       "sector": null,
       "symbol": "ERIE",
-      "weight": 0.011056
+      "weight": 0.011493
     },
     {
       "sector": null,
       "symbol": "ES",
-      "weight": 0.042957
+      "weight": 0.044064
     },
     {
       "sector": null,
       "symbol": "ESS",
-      "weight": 0.028017
+      "weight": 0.029004
     },
     {
       "sector": null,
       "symbol": "ETN",
-      "weight": 0.207061
+      "weight": 0.198845
     },
     {
       "sector": null,
       "symbol": "ETR",
-      "weight": 0.079997
+      "weight": 0.080767
     },
     {
       "sector": null,
       "symbol": "EVRG",
-      "weight": 0.032008
+      "weight": 0.032725
     },
     {
       "sector": null,
       "symbol": "EW",
-      "weight": 0.096846
+      "weight": 0.099045
     },
     {
       "sector": null,
       "symbol": "EXC",
-      "weight": 0.075699
+      "weight": 0.077428
     },
     {
       "sector": null,
       "symbol": "EXE",
-      "weight": 0.030621
+      "weight": 0.032196
     },
     {
       "sector": null,
       "symbol": "EXPD",
-      "weight": 0.04034
+      "weight": 0.04135
     },
     {
       "sector": null,
       "symbol": "EXPE",
-      "weight": 0.044333
+      "weight": 0.044666
     },
     {
       "sector": null,
       "symbol": "EXR",
-      "weight": 0.053336
+      "weight": 0.055133
     },
     {
       "sector": null,
       "symbol": "F",
-      "weight": 0.071225
+      "weight": 0.07703
     },
     {
       "sector": null,
       "symbol": "FANG",
-      "weight": 0.058339
+      "weight": 0.059388
     },
     {
       "sector": null,
       "symbol": "FAST",
-      "weight": 0.09736
+      "weight": 0.097716
     },
     {
       "sector": null,
       "symbol": "FCX",
-      "weight": 0.11374
+      "weight": 0.112297
     },
     {
       "sector": null,
       "symbol": "FDS",
-      "weight": 0.017695
+      "weight": 0.01863
     },
     {
       "sector": null,
       "symbol": "FDX",
-      "weight": 0.11182
+      "weight": 0.109645
     },
     {
       "sector": null,
       "symbol": "FDXF",
-      "weight": 0.024445
+      "weight": 0.022899
     },
     {
       "sector": null,
       "symbol": "FE",
-      "weight": 0.039724
+      "weight": 0.040091
     },
     {
       "sector": null,
       "symbol": "FERG",
-      "weight": 0.076989
+      "weight": 0.080178
     },
     {
       "sector": null,
       "symbol": "FFIV",
-      "weight": 0.029023
+      "weight": 0.028899
     },
     {
       "sector": null,
       "symbol": "FICO",
-      "weight": 0.023608
+      "weight": 0.024343
     },
     {
       "sector": null,
       "symbol": "FIS",
-      "weight": 0.021708
+      "weight": 0.023103
     },
     {
       "sector": null,
       "symbol": "FISV",
-      "weight": 0.048405
+      "weight": 0.051051
     },
     {
       "sector": null,
       "symbol": "FITB",
-      "weight": 0.074433
+      "weight": 0.075608
     },
     {
       "sector": null,
       "symbol": "FIX",
-      "weight": 0.063347
+      "weight": 0.062444
     },
     {
       "sector": null,
       "symbol": "FLEX",
-      "weight": 0.044186
+      "weight": 0.03998
     },
     {
       "sector": null,
       "symbol": "FOX",
-      "weight": 0.012361
+      "weight": 0.012567
     },
     {
       "sector": null,
       "symbol": "FOXA",
-      "weight": 0.033778
+      "weight": 0.034223
     },
     {
       "sector": null,
       "symbol": "FRT",
-      "weight": 0.014103
+      "weight": 0.014576
     },
     {
       "sector": null,
       "symbol": "FSLR",
-      "weight": 0.026412
+      "weight": 0.025675
     },
     {
       "sector": null,
       "symbol": "FTNT",
-      "weight": 0.130809
+      "weight": 0.134141
     },
     {
       "sector": null,
       "symbol": "FTV",
-      "weight": 0.031693
+      "weight": 0.031964
     },
     {
       "sector": null,
       "symbol": "GD",
-      "weight": 0.142172
+      "weight": 0.147306
     },
     {
       "sector": null,
       "symbol": "GDDY",
-      "weight": 0.020886
+      "weight": 0.021473
     },
     {
       "sector": null,
       "symbol": "GE",
-      "weight": 0.534077
+      "weight": 0.530299
     },
     {
       "sector": null,
       "symbol": "GEHC",
-      "weight": 0.059718
+      "weight": 0.0607
     },
     {
       "sector": null,
       "symbol": "GEN",
-      "weight": 0.026224
+      "weight": 0.026212
     },
     {
       "sector": null,
       "symbol": "GEV",
-      "weight": 0.324942
+      "weight": 0.306869
     },
     {
       "sector": null,
       "symbol": "GILD",
-      "weight": 0.333246
+      "weight": 0.353282
     },
     {
       "sector": null,
       "symbol": "GIS",
-      "weight": 0.029792
+      "weight": 0.031286
     },
     {
       "sector": null,
       "symbol": "GL",
-      "weight": 0.019299
+      "weight": 0.019537
     },
     {
       "sector": null,
       "symbol": "GLW",
-      "weight": 0.135585
+      "weight": 0.128111
     },
     {
       "sector": null,
       "symbol": "GM",
-      "weight": 0.115615
+      "weight": 0.118653
     },
     {
       "sector": null,
       "symbol": "GNRC",
-      "weight": 0.019365
+      "weight": 0.019242
     },
     {
       "sector": null,
       "symbol": "GOOG",
-      "weight": 2.079132
+      "weight": 2.076512
     },
     {
       "sector": null,
       "symbol": "GOOGL",
-      "weight": 2.582339
+      "weight": 2.583627
     },
     {
       "sector": null,
       "symbol": "GPC",
-      "weight": 0.027085
+      "weight": 0.027576
     },
     {
       "sector": null,
       "symbol": "GPN",
-      "weight": 0.029973
+      "weight": 0.034422
     },
     {
       "sector": null,
       "symbol": "GRMN",
-      "weight": 0.072779
+      "weight": 0.074831
     },
     {
       "sector": null,
       "symbol": "GS",
-      "weight": 0.398406
+      "weight": 0.376122
     },
     {
       "sector": null,
       "symbol": "GWW",
-      "weight": 0.099613
+      "weight": 0.098942
     },
     {
       "sector": null,
       "symbol": "HAL",
-      "weight": 0.042898
+      "weight": 0.042686
     },
     {
       "sector": null,
       "symbol": "HAS",
-      "weight": 0.026125
+      "weight": 0.025154
     },
     {
       "sector": null,
       "symbol": "HBAN",
-      "weight": 0.047774
+      "weight": 0.048275
     },
     {
       "sector": null,
       "symbol": "HCA",
-      "weight": 0.109413
+      "weight": 0.116574
     },
     {
       "sector": null,
       "symbol": "HD",
-      "weight": 0.541603
+      "weight": 0.580499
     },
     {
       "sector": null,
       "symbol": "HIG",
-      "weight": 0.05909
+      "weight": 0.060852
     },
     {
       "sector": null,
       "symbol": "HII",
-      "weight": 0.018197
+      "weight": 0.0189
     },
     {
       "sector": null,
       "symbol": "HLT",
-      "weight": 0.1314
+      "weight": 0.132668
     },
     {
       "sector": null,
       "symbol": "HON",
-      "weight": 0.111226
+      "weight": 0.114807
     },
     {
       "sector": null,
       "symbol": "HONA",
-      "weight": 0.079941
+      "weight": 0.080874
     },
     {
       "sector": null,
       "symbol": "HOOD",
-      "weight": 0.087726
+      "weight": 0.083964
     },
     {
       "sector": null,
       "symbol": "HPE",
-      "weight": 0.097455
+      "weight": 0.08735
     },
     {
       "sector": null,
       "symbol": "HPQ",
-      "weight": 0.04122
+      "weight": 0.046101
     },
     {
       "sector": null,
       "symbol": "HRL",
-      "weight": 0.010889
+      "weight": 0.010891
     },
     {
       "sector": null,
       "symbol": "HSIC",
-      "weight": 0.013288
+      "weight": 0.013885
     },
     {
       "sector": null,
       "symbol": "HST",
-      "weight": 0.027089
+      "weight": 0.02749
     },
     {
       "sector": null,
       "symbol": "HSY",
-      "weight": 0.040905
+      "weight": 0.042865
     },
     {
       "sector": null,
       "symbol": "HUBB",
-      "weight": 0.035842
+      "weight": 0.036662
     },
     {
       "sector": null,
       "symbol": "HUM",
-      "weight": 0.073861
+      "weight": 0.078919
     },
     {
       "sector": null,
       "symbol": "HWM",
-      "weight": 0.140272
+      "weight": 0.135555
     },
     {
       "sector": null,
       "symbol": "IBKR",
-      "weight": 0.055339
+      "weight": 0.054613
     },
     {
       "sector": null,
       "symbol": "IBM",
-      "weight": 0.340546
+      "weight": 0.369929
     },
     {
       "sector": null,
       "symbol": "ICE",
-      "weight": 0.15488
+      "weight": 0.16098
     },
     {
       "sector": null,
       "symbol": "IDXX",
-      "weight": 0.087507
+      "weight": 0.089934
     },
     {
       "sector": null,
       "symbol": "IEX",
-      "weight": 0.027205
+      "weight": 0.026964
     },
     {
       "sector": null,
       "symbol": "IFF",
-      "weight": 0.032569
+      "weight": 0.035633
     },
     {
       "sector": null,
       "symbol": "ILMN",
-      "weight": 0.048915
+      "weight": 0.048795
     },
     {
       "sector": null,
       "symbol": "INCY",
-      "weight": 0.03185
+      "weight": 0.033592
     },
     {
       "sector": null,
       "symbol": "INTC",
-      "weight": 0.446704
+      "weight": 0.436199
     },
     {
       "sector": null,
       "symbol": "INTU",
-      "weight": 0.136707
+      "weight": 0.119686
     },
     {
       "sector": null,
       "symbol": "INVH",
-      "weight": 0.02264
+      "weight": 0.024115
     },
     {
       "sector": null,
       "symbol": "IP",
-      "weight": 0.026612
+      "weight": 0.027411
     },
     {
       "sector": null,
       "symbol": "IQV",
-      "weight": 0.066388
+      "weight": 0.066466
     },
     {
       "sector": null,
       "symbol": "IR",
-      "weight": 0.044681
+      "weight": 0.04607
     },
     {
       "sector": null,
       "symbol": "IRM",
-      "weight": 0.052396
+      "weight": 0.050065
     },
     {
       "sector": null,
       "symbol": "ISRG",
-      "weight": 0.232273
+      "weight": 0.243373
     },
     {
       "sector": null,
       "symbol": "IT",
-      "weight": 0.017376
+      "weight": 0.018615
     },
     {
       "sector": null,
       "symbol": "ITW",
-      "weight": 0.115863
+      "weight": 0.11916
     },
     {
       "sector": null,
       "symbol": "IVZ",
-      "weight": 0.019971
+      "weight": 0.020184
     },
     {
       "sector": null,
       "symbol": "J",
-      "weight": 0.028995
+      "weight": 0.027263
     },
     {
       "sector": null,
       "symbol": "JBHT",
-      "weight": 0.027167
+      "weight": 0.027444
     },
     {
       "sector": null,
       "symbol": "JBL",
-      "weight": 0.041699
+      "weight": 0.038563
     },
     {
       "sector": null,
       "symbol": "JCI",
-      "weight": 0.13278
+      "weight": 0.133122
     },
     {
       "sector": null,
       "symbol": "JKHY",
-      "weight": 0.019583
+      "weight": 0.020917
     },
     {
       "sector": null,
       "symbol": "JNJ",
-      "weight": 1.038803
+      "weight": 1.064061
     },
     {
       "sector": null,
       "symbol": "JPM",
-      "weight": 1.373743
+      "weight": 1.357306
     },
     {
       "sector": null,
       "symbol": "KDP",
-      "weight": 0.078762
+      "weight": 0.081465
     },
     {
       "sector": null,
       "symbol": "KEY",
-      "weight": 0.029334
+      "weight": 0.029579
     },
     {
       "sector": null,
       "symbol": "KEYS",
-      "weight": 0.077429
+      "weight": 0.073574
     },
     {
       "sector": null,
       "symbol": "KHC",
-      "weight": 0.034829
+      "weight": 0.03701
     },
     {
       "sector": null,
       "symbol": "KIM",
-      "weight": 0.027666
+      "weight": 0.028407
     },
     {
       "sector": null,
       "symbol": "KKR",
-      "weight": 0.102579
+      "weight": 0.104658
     },
     {
       "sector": null,
       "symbol": "KLAC",
-      "weight": 0.298448
+      "weight": 0.282776
     },
     {
       "sector": null,
       "symbol": "KMB",
-      "weight": 0.104113
+      "weight": 0.108147
     },
     {
       "sector": null,
       "symbol": "KMI",
-      "weight": 0.09855
+      "weight": 0.100337
     },
     {
       "sector": null,
       "symbol": "KO",
-      "weight": 0.600658
+      "weight": 0.609354
     },
     {
       "sector": null,
       "symbol": "KR",
-      "weight": 0.062404
+      "weight": 0.064069
     },
     {
       "sector": null,
       "symbol": "L",
-      "weight": 0.02912
+      "weight": 0.029467
     },
     {
       "sector": null,
       "symbol": "LDOS",
-      "weight": 0.025409
+      "weight": 0.026574
     },
     {
       "sector": null,
       "symbol": "LEN",
-      "weight": 0.024785
+      "weight": 0.026885
     },
     {
       "sector": null,
       "symbol": "LH",
-      "weight": 0.048066
+      "weight": 0.048026
     },
     {
       "sector": null,
       "symbol": "LHX",
-      "weight": 0.076897
+      "weight": 0.07842
     },
     {
       "sector": null,
       "symbol": "LII",
-      "weight": 0.017554
+      "weight": 0.017907
     },
     {
       "sector": null,
       "symbol": "LIN",
-      "weight": 0.37961
+      "weight": 0.389884
     },
     {
       "sector": null,
       "symbol": "LITE",
-      "weight": 0.076544
+      "weight": 0.068088
     },
     {
       "sector": null,
       "symbol": "LLY",
-      "weight": 1.744824
+      "weight": 1.795888
     },
     {
       "sector": null,
       "symbol": "LMT",
-      "weight": 0.187588
+      "weight": 0.196346
     },
     {
       "sector": null,
       "symbol": "LNT",
-      "weight": 0.02969
+      "weight": 0.030382
     },
     {
       "sector": null,
       "symbol": "LOW",
-      "weight": 0.198305
+      "weight": 0.213009
     },
     {
       "sector": null,
       "symbol": "LRCX",
-      "weight": 0.411203
+      "weight": 0.373097
     },
     {
       "sector": null,
       "symbol": "LULU",
-      "weight": 0.017888
+      "weight": 0.018189
     },
     {
       "sector": null,
       "symbol": "LUV",
-      "weight": 0.036082
+      "weight": 0.036311
     },
     {
       "sector": null,
       "symbol": "LVS",
-      "weight": 0.01625
+      "weight": 0.016413
     },
     {
       "sector": null,
       "symbol": "LYB",
-      "weight": 0.024413
+      "weight": 0.023868
     },
     {
       "sector": null,
       "symbol": "LYV",
-      "weight": 0.045907
+      "weight": 0.046516
     },
     {
       "sector": null,
       "symbol": "MA",
-      "weight": 0.817384
+      "weight": 0.860093
     },
     {
       "sector": null,
       "symbol": "MAA",
-      "weight": 0.021363
+      "weight": 0.022128
     },
     {
       "sector": null,
       "symbol": "MAR",
-      "weight": 0.142693
+      "weight": 0.143139
     },
     {
       "sector": null,
       "symbol": "MAS",
-      "weight": 0.026106
+      "weight": 0.027384
     },
     {
       "sector": null,
       "symbol": "MCD",
-      "weight": 0.310861
+      "weight": 0.323231
     },
     {
       "sector": null,
       "symbol": "MCHP",
-      "weight": 0.051235
+      "weight": 0.050466
     },
     {
       "sector": null,
       "symbol": "MCK",
-      "weight": 0.199677
+      "weight": 0.202292
     },
     {
       "sector": null,
       "symbol": "MCO",
-      "weight": 0.113208
+      "weight": 0.116655
     },
     {
       "sector": null,
       "symbol": "MDLZ",
-      "weight": 0.135145
+      "weight": 0.139352
     },
     {
       "sector": null,
       "symbol": "MDT",
-      "weight": 0.198667
+      "weight": 0.189472
     },
     {
       "sector": null,
       "symbol": "MET",
-      "weight": 0.08391
+      "weight": 0.085689
     },
     {
       "sector": null,
       "symbol": "META",
-      "weight": 2.121946
+      "weight": 2.168183
     },
     {
       "sector": null,
       "symbol": "MGM",
-      "weight": 0.0095
+      "weight": 0.009842
     },
     {
       "sector": null,
       "symbol": "MKC",
-      "weight": 0.018904
+      "weight": 0.020538
     },
     {
       "sector": null,
       "symbol": "MLM",
-      "weight": 0.049275
+      "weight": 0.052117
     },
     {
       "sector": null,
       "symbol": "MMM",
-      "weight": 0.148377
+      "weight": 0.157648
     },
     {
       "sector": null,
       "symbol": "MNST",
-      "weight": 0.101529
+      "weight": 0.098322
     },
     {
       "sector": null,
       "symbol": "MO",
-      "weight": 0.201465
+      "weight": 0.205551
     },
     {
       "sector": null,
       "symbol": "MOS",
-      "weight": 0.010289
+      "weight": 0.010535
     },
     {
       "sector": null,
       "symbol": "MPC",
-      "weight": 0.166597
+      "weight": 0.156615
     },
     {
       "sector": null,
       "symbol": "MPWR",
-      "weight": 0.103016
+      "weight": 0.094845
     },
     {
       "sector": null,
       "symbol": "MRK",
-      "weight": 0.528945
+      "weight": 0.558111
     },
     {
       "sector": null,
       "symbol": "MRNA",
-      "weight": 0.119493
+      "weight": 0.132244
     },
     {
       "sector": null,
       "symbol": "MRSH",
-      "weight": 0.157686
+      "weight": 0.166747
     },
     {
       "sector": null,
       "symbol": "MRVL",
-      "weight": 0.195521
+      "weight": 0.184671
     },
     {
       "sector": null,
       "symbol": "MS",
-      "weight": 0.336927
+      "weight": 0.322266
     },
     {
       "sector": null,
       "symbol": "MSCI",
-      "weight": 0.073054
+      "weight": 0.073989
     },
     {
       "sector": null,
       "symbol": "MSFT",
-      "weight": 5.971496
+      "weight": 5.864666
     },
     {
       "sector": null,
       "symbol": "MSI",
-      "weight": 0.139229
+      "weight": 0.144167
     },
     {
       "sector": null,
       "symbol": "MTB",
-      "weight": 0.048954
+      "weight": 0.049996
     },
     {
       "sector": null,
       "symbol": "MTD",
-      "weight": 0.054925
+      "weight": 0.053567
     },
     {
       "sector": null,
       "symbol": "MU",
-      "weight": 1.258477
+      "weight": 1.0947
     },
     {
       "sector": null,
       "symbol": "NCLH",
-      "weight": 0.012776
+      "weight": 0.012708
     },
     {
       "sector": null,
       "symbol": "NDAQ",
-      "weight": 0.07411
+      "weight": 0.076249
     },
     {
       "sector": null,
       "symbol": "NDSN",
-      "weight": 0.027192
+      "weight": 0.027525
     },
     {
       "sector": null,
       "symbol": "NEE",
-      "weight": 0.281911
+      "weight": 0.284949
     },
     {
       "sector": null,
       "symbol": "NEM",
-      "weight": 0.170039
+      "weight": 0.172212
     },
     {
       "sector": null,
       "symbol": "NFLX",
-      "weight": 0.392719
+      "weight": 0.39866
     },
     {
       "sector": null,
       "symbol": "NI",
-      "weight": 0.03449
+      "weight": 0.034877
     },
     {
       "sector": null,
       "symbol": "NKE",
-      "weight": 0.066674
+      "weight": 0.07112
     },
     {
       "sector": null,
       "symbol": "NOC",
-      "weight": 0.116667
+      "weight": 0.119434
     },
     {
       "sector": null,
       "symbol": "NOW",
-      "weight": 0.148343
+      "weight": 0.153662
     },
     {
       "sector": null,
       "symbol": "NRG",
-      "weight": 0.032053
+      "weight": 0.031362
     },
     {
       "sector": null,
       "symbol": "NSC",
-      "weight": 0.114933
+      "weight": 0.118318
     },
     {
       "sector": null,
       "symbol": "NTAP",
-      "weight": 0.053912
+      "weight": 0.052211
     },
     {
       "sector": null,
       "symbol": "NTRS",
-      "weight": 0.049247
+      "weight": 0.049577
     },
     {
       "sector": null,
       "symbol": "NUE",
-      "weight": 0.090437
+      "weight": 0.09067
     },
     {
       "sector": null,
       "symbol": "NVDA",
-      "weight": 5.7013
+      "weight": 5.824482
     },
     {
       "sector": null,
       "symbol": "NVR",
-      "weight": 0.022682
+      "weight": 0.02472
     },
     {
       "sector": null,
       "symbol": "NWS",
-      "weight": 0.005545
+      "weight": 0.005705
     },
     {
       "sector": null,
       "symbol": "NWSA",
-      "weight": 0.014947
+      "weight": 0.015382
     },
     {
       "sector": null,
       "symbol": "NXPI",
-      "weight": 0.102503
-    },
-    {
-      "sector": null,
-      "symbol": "O",
-      "weight": 0.088087
-    },
-    {
-      "sector": null,
-      "symbol": "ODFL",
-      "weight": 0.052378
-    },
-    {
-      "sector": null,
-      "symbol": "OKE",
-      "weight": 0.088253
-    },
-    {
-      "sector": null,
-      "symbol": "OKTA",
-      "weight": 0.055418
-    },
-    {
-      "sector": null,
-      "symbol": "OMC",
-      "weight": 0.037905
-    },
-    {
-      "sector": null,
-      "symbol": "ON",
-      "weight": 0.041308
-    },
-    {
-      "sector": null,
-      "symbol": "ORCL",
-      "weight": 0.350307
-    },
-    {
-      "sector": null,
-      "symbol": "ORLY",
-      "weight": 0.120961
-    },
-    {
-      "sector": null,
-      "symbol": "OTIS",
-      "weight": 0.046679
-    },
-    {
-      "sector": null,
-      "symbol": "OXY",
-      "weight": 0.063267
-    },
-    {
-      "sector": null,
-      "symbol": "P",
-      "weight": 0.056618
-    },
-    {
-      "sector": null,
-      "symbol": "PANW",
-      "weight": 0.475858
-    },
-    {
-      "sector": null,
-      "symbol": "PAYX",
-      "weight": 0.057377
-    },
-    {
-      "sector": null,
-      "symbol": "PCAR",
-      "weight": 0.088738
-    },
-    {
-      "sector": null,
-      "symbol": "PCG",
-      "weight": 0.049703
-    },
-    {
-      "sector": null,
-      "symbol": "PEG",
-      "weight": 0.05979
-    },
-    {
-      "sector": null,
-      "symbol": "PEP",
-      "weight": 0.306015
-    },
-    {
-      "sector": null,
-      "symbol": "PFE",
-      "weight": 0.253171
-    },
-    {
-      "sector": null,
-      "symbol": "PFG",
-      "weight": 0.033702
-    },
-    {
-      "sector": null,
-      "symbol": "PG",
-      "weight": 0.62983
-    },
-    {
-      "sector": null,
-      "symbol": "PGR",
-      "weight": 0.215849
-    },
-    {
-      "sector": null,
-      "symbol": "PH",
-      "weight": 0.184615
-    },
-    {
-      "sector": null,
-      "symbol": "PHM",
-      "weight": 0.037077
-    },
-    {
-      "sector": null,
-      "symbol": "PKG",
-      "weight": 0.033961
-    },
-    {
-      "sector": null,
-      "symbol": "PLD",
-      "weight": 0.189278
-    },
-    {
-      "sector": null,
-      "symbol": "PLTR",
-      "weight": 0.570791
-    },
-    {
-      "sector": null,
-      "symbol": "PM",
-      "weight": 0.469051
-    },
-    {
-      "sector": null,
-      "symbol": "PNC",
-      "weight": 0.140424
-    },
-    {
-      "sector": null,
-      "symbol": "PNR",
-      "weight": 0.017963
-    },
-    {
-      "sector": null,
-      "symbol": "PNW",
-      "weight": 0.020029
-    },
-    {
-      "sector": null,
-      "symbol": "PODD",
-      "weight": 0.015388
-    },
-    {
-      "sector": null,
-      "symbol": "PPG",
-      "weight": 0.042921
-    },
-    {
-      "sector": null,
-      "symbol": "PPL",
-      "weight": 0.042278
-    },
-    {
-      "sector": null,
-      "symbol": "PRU",
-      "weight": 0.066797
-    },
-    {
-      "sector": null,
-      "symbol": "PSA",
-      "weight": 0.088698
-    },
-    {
-      "sector": null,
-      "symbol": "PSX",
-      "weight": 0.156182
-    },
-    {
-      "sector": null,
-      "symbol": "PTC",
-      "weight": 0.033974
-    },
-    {
-      "sector": null,
-      "symbol": "PWR",
-      "weight": 0.14236
-    },
-    {
-      "sector": null,
-      "symbol": "PYPL",
-      "weight": 0.077634
-    },
-    {
-      "sector": null,
-      "symbol": "Q",
-      "weight": 0.038488
-    },
-    {
-      "sector": null,
-      "symbol": "QCOM",
-      "weight": 0.279375
-    },
-    {
-      "sector": null,
-      "symbol": "RCL",
-      "weight": 0.121492
-    },
-    {
-      "sector": null,
-      "symbol": "RDDT",
-      "weight": 0.021199
-    },
-    {
-      "sector": null,
-      "symbol": "REG",
-      "weight": 0.019759
-    },
-    {
-      "sector": null,
-      "symbol": "REGN",
-      "weight": 0.145779
-    },
-    {
-      "sector": null,
-      "symbol": "RF",
-      "weight": 0.037718
-    },
-    {
-      "sector": null,
-      "symbol": "RJF",
-      "weight": 0.044624
-    },
-    {
-      "sector": null,
-      "symbol": "RL",
-      "weight": 0.022951
-    },
-    {
-      "sector": null,
-      "symbol": "RMD",
-      "weight": 0.055163
-    },
-    {
-      "sector": null,
-      "symbol": "ROK",
-      "weight": 0.068488
-    },
-    {
-      "sector": null,
-      "symbol": "ROL",
-      "weight": 0.018063
-    },
-    {
-      "sector": null,
-      "symbol": "ROP",
-      "weight": 0.07392
-    },
-    {
-      "sector": null,
-      "symbol": "ROST",
-      "weight": 0.113679
-    },
-    {
-      "sector": null,
-      "symbol": "RSG",
-      "weight": 0.077755
-    },
-    {
-      "sector": null,
-      "symbol": "RTX",
-      "weight": 0.419333
-    },
-    {
-      "sector": null,
-      "symbol": "RVTY",
-      "weight": 0.02738
-    },
-    {
-      "sector": null,
-      "symbol": "SBAC",
-      "weight": 0.029126
-    },
-    {
-      "sector": null,
-      "symbol": "SBUX",
-      "weight": 0.192373
-    },
-    {
-      "sector": null,
-      "symbol": "SCHW",
-      "weight": 0.241492
-    },
-    {
-      "sector": null,
-      "symbol": "SHW",
-      "weight": 0.124984
-    },
-    {
-      "sector": null,
-      "symbol": "SJM",
-      "weight": 0.022673
-    },
-    {
-      "sector": null,
-      "symbol": "SKYD",
-      "weight": 0.005581
-    },
-    {
-      "sector": null,
-      "symbol": "SLB",
-      "weight": 0.114587
-    },
-    {
-      "sector": null,
-      "symbol": "SMCI",
-      "weight": 0.021719
-    },
-    {
-      "sector": null,
-      "symbol": "SNA",
-      "weight": 0.029729
-    },
-    {
-      "sector": null,
-      "symbol": "SNDK",
-      "weight": 0.177986
-    },
-    {
-      "sector": null,
-      "symbol": "SNPS",
-      "weight": 0.133222
-    },
-    {
-      "sector": null,
-      "symbol": "SO",
-      "weight": 0.173267
-    },
-    {
-      "sector": null,
-      "symbol": "SOLV",
-      "weight": 0.020046
-    },
-    {
-      "sector": null,
-      "symbol": "SPG",
-      "weight": 0.117649
-    },
-    {
-      "sector": null,
-      "symbol": "SPGI",
-      "weight": 0.215854
-    },
-    {
-      "sector": null,
-      "symbol": "SRE",
-      "weight": 0.080745
-    },
-    {
-      "sector": null,
-      "symbol": "STE",
-      "weight": 0.03988
-    },
-    {
-      "sector": null,
-      "symbol": "STLD",
-      "weight": 0.047477
-    },
-    {
-      "sector": null,
-      "symbol": "STT",
-      "weight": 0.071327
-    },
-    {
-      "sector": null,
-      "symbol": "STX",
-      "weight": 0.19079
-    },
-    {
-      "sector": null,
-      "symbol": "STZ",
-      "weight": 0.034314
-    },
-    {
-      "sector": null,
-      "symbol": "SW",
-      "weight": 0.032823
-    },
-    {
-      "sector": null,
-      "symbol": "SWK",
-      "weight": 0.025992
-    },
-    {
-      "sector": null,
-      "symbol": "SWKS",
-      "weight": 0.029035
-    },
-    {
-      "sector": null,
-      "symbol": "SYF",
-      "weight": 0.036023
-    },
-    {
-      "sector": null,
-      "symbol": "SYK",
-      "weight": 0.176442
-    },
-    {
-      "sector": null,
-      "symbol": "SYY",
-      "weight": 0.05973
-    },
-    {
-      "sector": null,
-      "symbol": "T",
-      "weight": 0.241456
-    },
-    {
-      "sector": null,
-      "symbol": "TDG",
-      "weight": 0.103185
-    },
-    {
-      "sector": null,
-      "symbol": "TDY",
-      "weight": 0.046652
-    },
-    {
-      "sector": null,
-      "symbol": "TECH",
-      "weight": 0.018457
-    },
-    {
-      "sector": null,
-      "symbol": "TEL",
-      "weight": 0.098355
-    },
-    {
-      "sector": null,
-      "symbol": "TER",
-      "weight": 0.057608
-    },
-    {
-      "sector": null,
-      "symbol": "TFC",
-      "weight": 0.091849
-    },
-    {
-      "sector": null,
-      "symbol": "TGT",
-      "weight": 0.122917
-    },
-    {
-      "sector": null,
-      "symbol": "TJX",
-      "weight": 0.248645
-    },
-    {
-      "sector": null,
-      "symbol": "TKO",
-      "weight": 0.017371
-    },
-    {
-      "sector": null,
-      "symbol": "TMO",
-      "weight": 0.410839
-    },
-    {
-      "sector": null,
-      "symbol": "TMUS",
-      "weight": 0.126664
-    },
-    {
-      "sector": null,
-      "symbol": "TPL",
-      "weight": 0.02629
-    },
-    {
-      "sector": null,
-      "symbol": "TPR",
-      "weight": 0.039593
-    },
-    {
-      "sector": null,
-      "symbol": "TRGP",
       "weight": 0.098812
     },
     {
       "sector": null,
+      "symbol": "O",
+      "weight": 0.091941
+    },
+    {
+      "sector": null,
+      "symbol": "ODFL",
+      "weight": 0.05257
+    },
+    {
+      "sector": null,
+      "symbol": "OKE",
+      "weight": 0.08808
+    },
+    {
+      "sector": null,
+      "symbol": "OKTA",
+      "weight": 0.053997
+    },
+    {
+      "sector": null,
+      "symbol": "OMC",
+      "weight": 0.040134
+    },
+    {
+      "sector": null,
+      "symbol": "ON",
+      "weight": 0.039228
+    },
+    {
+      "sector": null,
+      "symbol": "ORCL",
+      "weight": 0.328749
+    },
+    {
+      "sector": null,
+      "symbol": "ORLY",
+      "weight": 0.126147
+    },
+    {
+      "sector": null,
+      "symbol": "OTIS",
+      "weight": 0.048438
+    },
+    {
+      "sector": null,
+      "symbol": "OXY",
+      "weight": 0.063363
+    },
+    {
+      "sector": null,
+      "symbol": "P",
+      "weight": 0.05076
+    },
+    {
+      "sector": null,
+      "symbol": "PANW",
+      "weight": 0.467984
+    },
+    {
+      "sector": null,
+      "symbol": "PAYX",
+      "weight": 0.060963
+    },
+    {
+      "sector": null,
+      "symbol": "PCAR",
+      "weight": 0.09187
+    },
+    {
+      "sector": null,
+      "symbol": "PCG",
+      "weight": 0.050785
+    },
+    {
+      "sector": null,
+      "symbol": "PEG",
+      "weight": 0.060592
+    },
+    {
+      "sector": null,
+      "symbol": "PEP",
+      "weight": 0.31652
+    },
+    {
+      "sector": null,
+      "symbol": "PFE",
+      "weight": 0.26134
+    },
+    {
+      "sector": null,
+      "symbol": "PFG",
+      "weight": 0.034266
+    },
+    {
+      "sector": null,
+      "symbol": "PG",
+      "weight": 0.649293
+    },
+    {
+      "sector": null,
+      "symbol": "PGR",
+      "weight": 0.223803
+    },
+    {
+      "sector": null,
+      "symbol": "PH",
+      "weight": 0.182737
+    },
+    {
+      "sector": null,
+      "symbol": "PHM",
+      "weight": 0.040758
+    },
+    {
+      "sector": null,
+      "symbol": "PKG",
+      "weight": 0.03534
+    },
+    {
+      "sector": null,
+      "symbol": "PLD",
+      "weight": 0.194691
+    },
+    {
+      "sector": null,
+      "symbol": "PLTR",
+      "weight": 0.60692
+    },
+    {
+      "sector": null,
+      "symbol": "PM",
+      "weight": 0.463223
+    },
+    {
+      "sector": null,
+      "symbol": "PNC",
+      "weight": 0.141763
+    },
+    {
+      "sector": null,
+      "symbol": "PNR",
+      "weight": 0.019037
+    },
+    {
+      "sector": null,
+      "symbol": "PNW",
+      "weight": 0.020245
+    },
+    {
+      "sector": null,
+      "symbol": "PODD",
+      "weight": 0.015981
+    },
+    {
+      "sector": null,
+      "symbol": "PPG",
+      "weight": 0.044908
+    },
+    {
+      "sector": null,
+      "symbol": "PPL",
+      "weight": 0.043045
+    },
+    {
+      "sector": null,
+      "symbol": "PRU",
+      "weight": 0.066679
+    },
+    {
+      "sector": null,
+      "symbol": "PSA",
+      "weight": 0.091671
+    },
+    {
+      "sector": null,
+      "symbol": "PSX",
+      "weight": 0.151752
+    },
+    {
+      "sector": null,
+      "symbol": "PTC",
+      "weight": 0.034005
+    },
+    {
+      "sector": null,
+      "symbol": "PWR",
+      "weight": 0.136891
+    },
+    {
+      "sector": null,
+      "symbol": "PYPL",
+      "weight": 0.079531
+    },
+    {
+      "sector": null,
+      "symbol": "Q",
+      "weight": 0.036681
+    },
+    {
+      "sector": null,
+      "symbol": "QCOM",
+      "weight": 0.290517
+    },
+    {
+      "sector": null,
+      "symbol": "RCL",
+      "weight": 0.125749
+    },
+    {
+      "sector": null,
+      "symbol": "RDDT",
+      "weight": 0.021558
+    },
+    {
+      "sector": null,
+      "symbol": "REG",
+      "weight": 0.020133
+    },
+    {
+      "sector": null,
+      "symbol": "REGN",
+      "weight": 0.155019
+    },
+    {
+      "sector": null,
+      "symbol": "RF",
+      "weight": 0.038336
+    },
+    {
+      "sector": null,
+      "symbol": "RJF",
+      "weight": 0.045683
+    },
+    {
+      "sector": null,
+      "symbol": "RL",
+      "weight": 0.024371
+    },
+    {
+      "sector": null,
+      "symbol": "RMD",
+      "weight": 0.057151
+    },
+    {
+      "sector": null,
+      "symbol": "ROK",
+      "weight": 0.068735
+    },
+    {
+      "sector": null,
+      "symbol": "ROL",
+      "weight": 0.018273
+    },
+    {
+      "sector": null,
+      "symbol": "ROP",
+      "weight": 0.077046
+    },
+    {
+      "sector": null,
+      "symbol": "ROST",
+      "weight": 0.115298
+    },
+    {
+      "sector": null,
+      "symbol": "RSG",
+      "weight": 0.080086
+    },
+    {
+      "sector": null,
+      "symbol": "RTX",
+      "weight": 0.426431
+    },
+    {
+      "sector": null,
+      "symbol": "RVTY",
+      "weight": 0.027208
+    },
+    {
+      "sector": null,
+      "symbol": "SBAC",
+      "weight": 0.02996
+    },
+    {
+      "sector": null,
+      "symbol": "SBUX",
+      "weight": 0.198173
+    },
+    {
+      "sector": null,
+      "symbol": "SCHW",
+      "weight": 0.244708
+    },
+    {
+      "sector": null,
+      "symbol": "SHW",
+      "weight": 0.132633
+    },
+    {
+      "sector": null,
+      "symbol": "SJM",
+      "weight": 0.022436
+    },
+    {
+      "sector": null,
+      "symbol": "SKYD",
+      "weight": 0.005742
+    },
+    {
+      "sector": null,
+      "symbol": "SLB",
+      "weight": 0.115942
+    },
+    {
+      "sector": null,
+      "symbol": "SMCI",
+      "weight": 0.021212
+    },
+    {
+      "sector": null,
+      "symbol": "SNA",
+      "weight": 0.030196
+    },
+    {
+      "sector": null,
+      "symbol": "SNDK",
+      "weight": 0.13864
+    },
+    {
+      "sector": null,
+      "symbol": "SNPS",
+      "weight": 0.125105
+    },
+    {
+      "sector": null,
+      "symbol": "SO",
+      "weight": 0.176247
+    },
+    {
+      "sector": null,
+      "symbol": "SOLV",
+      "weight": 0.020342
+    },
+    {
+      "sector": null,
+      "symbol": "SPG",
+      "weight": 0.122089
+    },
+    {
+      "sector": null,
+      "symbol": "SPGI",
+      "weight": 0.224412
+    },
+    {
+      "sector": null,
+      "symbol": "SRE",
+      "weight": 0.083614
+    },
+    {
+      "sector": null,
+      "symbol": "STE",
+      "weight": 0.040838
+    },
+    {
+      "sector": null,
+      "symbol": "STLD",
+      "weight": 0.047121
+    },
+    {
+      "sector": null,
+      "symbol": "STT",
+      "weight": 0.071605
+    },
+    {
+      "sector": null,
+      "symbol": "STX",
+      "weight": 0.172645
+    },
+    {
+      "sector": null,
+      "symbol": "STZ",
+      "weight": 0.033921
+    },
+    {
+      "sector": null,
+      "symbol": "SW",
+      "weight": 0.035348
+    },
+    {
+      "sector": null,
+      "symbol": "SWK",
+      "weight": 0.026346
+    },
+    {
+      "sector": null,
+      "symbol": "SWKS",
+      "weight": 0.030238
+    },
+    {
+      "sector": null,
+      "symbol": "SYF",
+      "weight": 0.035875
+    },
+    {
+      "sector": null,
+      "symbol": "SYK",
+      "weight": 0.187406
+    },
+    {
+      "sector": null,
+      "symbol": "SYY",
+      "weight": 0.063234
+    },
+    {
+      "sector": null,
+      "symbol": "T",
+      "weight": 0.253553
+    },
+    {
+      "sector": null,
+      "symbol": "TDG",
+      "weight": 0.10237
+    },
+    {
+      "sector": null,
+      "symbol": "TDY",
+      "weight": 0.047149
+    },
+    {
+      "sector": null,
+      "symbol": "TECH",
+      "weight": 0.018422
+    },
+    {
+      "sector": null,
+      "symbol": "TEL",
+      "weight": 0.098733
+    },
+    {
+      "sector": null,
+      "symbol": "TER",
+      "weight": 0.053673
+    },
+    {
+      "sector": null,
+      "symbol": "TFC",
+      "weight": 0.094147
+    },
+    {
+      "sector": null,
+      "symbol": "TGT",
+      "weight": 0.126266
+    },
+    {
+      "sector": null,
+      "symbol": "TJX",
+      "weight": 0.260267
+    },
+    {
+      "sector": null,
+      "symbol": "TKO",
+      "weight": 0.018309
+    },
+    {
+      "sector": null,
+      "symbol": "TMO",
+      "weight": 0.408468
+    },
+    {
+      "sector": null,
+      "symbol": "TMUS",
+      "weight": 0.12942
+    },
+    {
+      "sector": null,
+      "symbol": "TPL",
+      "weight": 0.024716
+    },
+    {
+      "sector": null,
+      "symbol": "TPR",
+      "weight": 0.041444
+    },
+    {
+      "sector": null,
+      "symbol": "TRGP",
+      "weight": 0.098741
+    },
+    {
+      "sector": null,
       "symbol": "TRMB",
-      "weight": 0.019622
+      "weight": 0.020829
     },
     {
       "sector": null,
       "symbol": "TROW",
-      "weight": 0.036386
+      "weight": 0.035871
     },
     {
       "sector": null,
       "symbol": "TRV",
-      "weight": 0.131335
+      "weight": 0.136655
     },
     {
       "sector": null,
       "symbol": "TSCO",
-      "weight": 0.032358
+      "weight": 0.033685
     },
     {
       "sector": null,
       "symbol": "TSLA",
-      "weight": 1.702997
+      "weight": 1.727134
     },
     {
       "sector": null,
       "symbol": "TSN",
-      "weight": 0.02917
+      "weight": 0.028981
     },
     {
       "sector": null,
       "symbol": "TT",
-      "weight": 0.142488
+      "weight": 0.142915
     },
     {
       "sector": null,
       "symbol": "TTWO",
-      "weight": 0.059214
+      "weight": 0.064449
     },
     {
       "sector": null,
       "symbol": "TWLO",
-      "weight": 0.044129
+      "weight": 0.044579
     },
     {
       "sector": null,
       "symbol": "TXN",
-      "weight": 0.42133
+      "weight": 0.397946
     },
     {
       "sector": null,
       "symbol": "TXT",
-      "weight": 0.022779
+      "weight": 0.022682
     },
     {
       "sector": null,
       "symbol": "TYL",
-      "weight": 0.024852
+      "weight": 0.025814
     },
     {
       "sector": null,
       "symbol": "UAL",
-      "weight": 0.055455
+      "weight": 0.054863
     },
     {
       "sector": null,
       "symbol": "UBER",
-      "weight": 0.216334
+      "weight": 0.218563
     },
     {
       "sector": null,
       "symbol": "UDR",
-      "weight": 0.016907
+      "weight": 0.017526
     },
     {
       "sector": null,
       "symbol": "UHS",
-      "weight": 0.014604
+      "weight": 0.015888
     },
     {
       "sector": null,
       "symbol": "ULTA",
-      "weight": 0.043446
+      "weight": 0.044321
     },
     {
       "sector": null,
       "symbol": "UNH",
-      "weight": 0.47885
+      "weight": 0.501059
     },
     {
       "sector": null,
       "symbol": "UNP",
-      "weight": 0.278445
+      "weight": 0.285552
     },
     {
       "sector": null,
       "symbol": "UPS",
-      "weight": 0.1319
+      "weight": 0.134604
     },
     {
       "sector": null,
       "symbol": "URI",
-      "weight": 0.106477
+      "weight": 0.101959
     },
     {
       "sector": null,
       "symbol": "USB",
-      "weight": 0.144039
+      "weight": 0.147119
     },
     {
       "sector": null,
       "symbol": "V",
-      "weight": 1.10624
+      "weight": 1.165838
     },
     {
       "sector": null,
       "symbol": "VEEV",
-      "weight": 0.063432
+      "weight": 0.065522
     },
     {
       "sector": null,
       "symbol": "VICI",
-      "weight": 0.043003
+      "weight": 0.044606
     },
     {
       "sector": null,
       "symbol": "VLO",
-      "weight": 0.157337
+      "weight": 0.149979
     },
     {
       "sector": null,
       "symbol": "VLTO",
-      "weight": 0.045691
+      "weight": 0.047257
     },
     {
       "sector": null,
       "symbol": "VMC",
-      "weight": 0.057597
+      "weight": 0.061054
     },
     {
       "sector": null,
       "symbol": "VMRK",
-      "weight": 0.072606
+      "weight": 0.075606
     },
     {
       "sector": null,
       "symbol": "VRSK",
-      "weight": 0.041936
+      "weight": 0.042776
     },
     {
       "sector": null,
       "symbol": "VRSN",
-      "weight": 0.040209
+      "weight": 0.041871
     },
     {
       "sector": null,
       "symbol": "VRT",
-      "weight": 0.11499
+      "weight": 0.107644
     },
     {
       "sector": null,
       "symbol": "VRTX",
-      "weight": 0.21306
+      "weight": 0.230579
     },
     {
       "sector": null,
       "symbol": "VST",
-      "weight": 0.063236
+      "weight": 0.061724
     },
     {
       "sector": null,
       "symbol": "VTR",
-      "weight": 0.07205
+      "weight": 0.072266
     },
     {
       "sector": null,
       "symbol": "VTRS",
-      "weight": 0.036866
+      "weight": 0.036733
     },
     {
       "sector": null,
       "symbol": "VYLR",
-      "weight": 0.072822
+      "weight": 0.074567
     },
     {
       "sector": null,
       "symbol": "VZ",
-      "weight": 0.306531
+      "weight": 0.316501
     },
     {
       "sector": null,
       "symbol": "WAB",
-      "weight": 0.076356
+      "weight": 0.078141
     },
     {
       "sector": null,
       "symbol": "WAT",
-      "weight": 0.072473
+      "weight": 0.072149
     },
     {
       "sector": null,
       "symbol": "WDAY",
-      "weight": 0.056077
+      "weight": 0.058303
     },
     {
       "sector": null,
       "symbol": "WDC",
-      "weight": 0.172758
+      "weight": 0.158416
     },
     {
       "sector": null,
       "symbol": "WEC",
-      "weight": 0.061229
+      "weight": 0.062727
     },
     {
       "sector": null,
       "symbol": "WELL",
-      "weight": 0.283
+      "weight": 0.286156
     },
     {
       "sector": null,
       "symbol": "WFC",
-      "weight": 0.393447
+      "weight": 0.394618
     },
     {
       "sector": null,
       "symbol": "WM",
-      "weight": 0.143245
+      "weight": 0.148255
     },
     {
       "sector": null,
       "symbol": "WMB",
-      "weight": 0.130717
+      "weight": 0.131202
     },
     {
       "sector": null,
       "symbol": "WMT",
-      "weight": 0.906319
+      "weight": 0.947693
     },
     {
       "sector": null,
       "symbol": "WRB",
-      "weight": 0.028299
+      "weight": 0.028976
     },
     {
       "sector": null,
       "symbol": "WSM",
-      "weight": 0.042061
+      "weight": 0.040438
     },
     {
       "sector": null,
       "symbol": "WST",
-      "weight": 0.044849
+      "weight": 0.042123
     },
     {
       "sector": null,
       "symbol": "WTW",
-      "weight": 0.049676
+      "weight": 0.052815
     },
     {
       "sector": null,
       "symbol": "WY",
-      "weight": 0.02264
+      "weight": 0.02375
     },
     {
       "sector": null,
       "symbol": "WYNN",
-      "weight": 0.009477
+      "weight": 0.009927
     },
     {
       "sector": null,
       "symbol": "XEL",
-      "weight": 0.080316
+      "weight": 0.08189
     },
     {
       "sector": null,
       "symbol": "XOM",
-      "weight": 1.054647
+      "weight": 1.047843
     },
     {
       "sector": null,
       "symbol": "XYL",
-      "weight": 0.035903
+      "weight": 0.036307
     },
     {
       "sector": null,
       "symbol": "XYZ",
-      "weight": 0.064818
+      "weight": 0.066375
     },
     {
       "sector": null,
       "symbol": "YUM",
-      "weight": 0.070203
+      "weight": 0.073225
     },
     {
       "sector": null,
       "symbol": "ZBH",
-      "weight": 0.031246
+      "weight": 0.033853
     },
     {
       "sector": null,
       "symbol": "ZBRA",
-      "weight": 0.024093
+      "weight": 0.024512
     },
     {
       "sector": null,
       "symbol": "ZTS",
-      "weight": 0.053901
+      "weight": 0.055047
     }
   ]
 }
